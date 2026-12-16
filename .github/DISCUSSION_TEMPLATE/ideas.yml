@@ -1,0 +1,39 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas for OpenFishh are welcome. Describe the problem first; the best solution may differ from the first one that comes to mind.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area"
+      options:
+        - "Agents and the daily cycle"
+        - "Knowledge graph and provenance"
+        - "Grading and calibration"
+        - "Reports and exploration"
+        - "Frontend"
+        - "Docs"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "The problem"
+      description: "What is hard, missing or wrong today, and who does it affect?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Your idea"
+      description: "What would you change or add?"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives or prior work"
+      description: "Other approaches, tools or papers you know of."

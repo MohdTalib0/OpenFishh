@@ -1,0 +1,36 @@
+title: "[Q&A] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking about OpenFishh. Search existing discussions first; your question may already have an answer.
+        Found a bug? Please open an issue instead. Found a security problem? Follow SECURITY.md and report it privately.
+  - type: dropdown
+    id: context
+    attributes:
+      label: "How are you running OpenFishh?"
+      options:
+        - "Local (backend + frontend)"
+        - "Docker / docker-compose"
+        - "Reading the code or results only"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question"
+      description: "What are you trying to do or understand?"
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: "What you tried"
+      description: "Commands, settings or sources you checked, and what happened. Paste logs as text, not screenshots."
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: "Setup details"
+      description: "LLM provider and model, search provider, OS, Python and Node versions, and the commit or release you're on."
+      placeholder: "OpenRouter, model X, DuckDuckGo search, Ubuntu 24.04, Python 3.12, Node 22, commit abc1234"
